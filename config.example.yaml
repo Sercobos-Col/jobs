@@ -1,0 +1,12 @@
+# Ejemplo de configuración — puedes cargarlo en la app
+dry_run: true
+headless: true
+provider: linkedin
+search:
+  keywords: "Civil Engineer OR Road Construction OR Oil & Gas"
+  locations: ["Saudi Arabia","United Arab Emirates","Qatar","Germany","Canada","Australia"]
+  seniority: ["Mid-Senior level","Director","Manager"]
+  date_posted: "Past week"
+cv_filename: ""
+rate_limit_seconds: [8, 15]
+apply_limit_per_session: 15
